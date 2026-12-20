@@ -18,7 +18,7 @@ try:
     print("Element at index 5:", list1[5])
 except IndexError:
     print("You're out of list range")
-    ```
+```
 ## Output
 You're out of list range
 
